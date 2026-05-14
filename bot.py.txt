@@ -4,8 +4,8 @@ from aiogram import Bot, Dispatcher, types
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton, LabeledPrice
 from aiogram.filters import CommandStart
 
-TOKEN = "ВСТАВЬ_ТОКЕН"
-CHANNEL = "@ВСТАВЬ_КАНАЛ"
+TOKEN = "8853629757:AAHwq3zsRcIMgYDV-yq8R14XXturYnbzz6o"
+CHANNEL = "@OGESLIVOT"
 PAY_TOKEN = "381764678:TEST:28945"
 
 bot = Bot(token=TOKEN)
